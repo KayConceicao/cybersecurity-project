@@ -1,0 +1,426 @@
+[
+  {
+    "title": "Cyber Security",
+    "displayTitle": "Cyber Security ",
+    "body": "",
+    "_classes": "",
+    "subtitle": "",
+    "pageBody": "<p>Nulla eget felis sit amet libero pellentesque efficitur quis at neque. Donec faucibus nisl lorem, quis ullamcorper nibh congue at.</p>",
+    "instruction": "",
+    "_htmlClasses": "",
+    "linkText": "View",
+    "duration": "",
+    "_lockedBy": [],
+    "_lockType": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": true,
+    "_isVisible": true,
+    "_requireCompletionOf": -1,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_id": "68e2c7fb432fa70c5d3c32e1",
+    "_parentId": "course",
+    "_type": "page",
+    "_graphic": {
+      "alt": "",
+      "src": ""
+    },
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_keepScrollPosition": {
+      "_isEnabled": true
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_showPageCompletion": true,
+      "_isCompletionIndicatorEnabled": false,
+      "_excludeAssessments": false
+    },
+    "_bookmarking": {
+      "_isEnabled": true,
+      "_level": "inherit"
+    },
+    "_homeButton": {
+      "_isEnabled": true,
+      "_hideHomeButton": false,
+      "_hideBackButton": true,
+      "_redirectToId": "",
+      "alt": "Menu",
+      "navLabel": "Menu",
+      "_navTooltip": {
+        "_isEnabled": true,
+        "text": "Menu"
+      }
+    },
+    "_pageIncompletePrompt": {
+      "_isEnabled": true
+    },
+    "_boxMenu": {
+      "_renderAsGroup": false
+    },
+    "_vanilla": {
+      "_backgroundImage": {
+        "_xlarge": "course/en/assets/92a10cc0e641a763d5cb582a5189985212ab26c8.png",
+        "_large": "course/en/assets/92a10cc0e641a763d5cb582a5189985212ab26c8.png",
+        "_medium": "course/en/assets/92a10cc0e641a763d5cb582a5189985212ab26c8.png",
+        "_small": "course/en/assets/92a10cc0e641a763d5cb582a5189985212ab26c8.png"
+      },
+      "_backgroundStyles": {
+        "_backgroundRepeat": "repeat-y",
+        "_backgroundSize": "contain",
+        "_backgroundPosition": "center top"
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_pageHeader": {
+        "_textAlignment": {
+          "_title": "",
+          "_body": "",
+          "_instruction": ""
+        },
+        "_backgroundImage": {
+          "_xlarge": "",
+          "_large": "",
+          "_medium": "",
+          "_small": ""
+        },
+        "_backgroundStyles": {
+          "_backgroundRepeat": "no-repeat",
+          "_backgroundSize": "contain",
+          "_backgroundPosition": "right bottom"
+        },
+        "_minimumHeights": {
+          "_xlarge": null,
+          "_large": null,
+          "_medium": null,
+          "_small": null
+        }
+      }
+    }
+  },
+  {
+    "title": "Passwords ",
+    "displayTitle": "Passwords ",
+    "body": "",
+    "_classes": "",
+    "subtitle": "",
+    "pageBody": "<p>Aenean convallis interdum scelerisque. Maecenas ac neque accumsan, blandit mi id, facilisis nisi. Fusce mattis urna sit amet ipsum sagittis commodo.&nbsp;</p>",
+    "instruction": "Scroll down to get started.",
+    "_htmlClasses": "",
+    "linkText": "View",
+    "duration": "8 mins",
+    "_lockedBy": [],
+    "_lockType": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_requireCompletionOf": -1,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_id": "68e2c7fb432fa70c5d3c32df",
+    "_type": "page",
+    "_parentId": "course",
+    "_graphic": {
+      "alt": "",
+      "src": "course/en/assets/a9a2fdfd2f8f196774b168ba1004bfd42fe81727.png"
+    },
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_keepScrollPosition": {
+      "_isEnabled": true
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_showPageCompletion": true,
+      "_isCompletionIndicatorEnabled": false,
+      "_excludeAssessments": false
+    },
+    "_bookmarking": {
+      "_isEnabled": true,
+      "_level": "inherit"
+    },
+    "_homeButton": {
+      "_isEnabled": true,
+      "_hideHomeButton": false,
+      "_hideBackButton": true,
+      "_redirectToId": "",
+      "alt": "Menu",
+      "navLabel": "Menu",
+      "_navTooltip": {
+        "_isEnabled": true,
+        "text": "Menu"
+      }
+    },
+    "_pageIncompletePrompt": {
+      "_isEnabled": true
+    },
+    "_boxMenu": {
+      "_renderAsGroup": false
+    },
+    "_vanilla": {
+      "_backgroundImage": {
+        "_xlarge": "course/en/assets/92a10cc0e641a763d5cb582a5189985212ab26c8.png",
+        "_large": "course/en/assets/92a10cc0e641a763d5cb582a5189985212ab26c8.png",
+        "_medium": "course/en/assets/92a10cc0e641a763d5cb582a5189985212ab26c8.png",
+        "_small": "course/en/assets/92a10cc0e641a763d5cb582a5189985212ab26c8.png"
+      },
+      "_backgroundStyles": {
+        "_backgroundRepeat": "repeat-y",
+        "_backgroundSize": "contain",
+        "_backgroundPosition": "center top"
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_pageHeader": {
+        "_textAlignment": {
+          "_title": "",
+          "_body": "",
+          "_instruction": ""
+        },
+        "_backgroundImage": {
+          "_xlarge": "",
+          "_large": "",
+          "_medium": "",
+          "_small": ""
+        },
+        "_backgroundStyles": {
+          "_backgroundRepeat": "no-repeat",
+          "_backgroundSize": "cover",
+          "_backgroundPosition": "center center"
+        },
+        "_minimumHeights": {
+          "_xlarge": null,
+          "_large": null,
+          "_medium": null,
+          "_small": null
+        }
+      }
+    }
+  },
+  {
+    "title": "Phishing, Ransomware, Social Engineering",
+    "displayTitle": "Phishing, Ransomware, Social Engineering",
+    "body": "",
+    "_classes": "",
+    "subtitle": "",
+    "pageBody": "<p>Nulla eget felis sit amet libero pellentesque efficitur quis at neque. Donec faucibus nisl lorem, quis ullamcorper nibh congue at.</p>",
+    "instruction": "Scroll down to get started.",
+    "_htmlClasses": "",
+    "linkText": "View",
+    "duration": "11 mins",
+    "_lockedBy": [],
+    "_lockType": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_requireCompletionOf": -1,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_id": "68e2c7fb432fa70c5d3c32e0",
+    "_parentId": "course",
+    "_type": "page",
+    "_graphic": {
+      "alt": "",
+      "src": "course/en/assets/0f5cf6b76aec56bd7a58a86f090c3e3de210431b.png"
+    },
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_keepScrollPosition": {
+      "_isEnabled": true
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_showPageCompletion": true,
+      "_isCompletionIndicatorEnabled": false,
+      "_excludeAssessments": false
+    },
+    "_bookmarking": {
+      "_isEnabled": true,
+      "_level": "inherit"
+    },
+    "_homeButton": {
+      "_isEnabled": true,
+      "_hideHomeButton": false,
+      "_hideBackButton": true,
+      "_redirectToId": "",
+      "alt": "Menu",
+      "navLabel": "Menu",
+      "_navTooltip": {
+        "_isEnabled": true,
+        "text": "Menu"
+      }
+    },
+    "_pageIncompletePrompt": {
+      "_isEnabled": true
+    },
+    "_boxMenu": {
+      "_renderAsGroup": false
+    },
+    "_vanilla": {
+      "_backgroundImage": {
+        "_xlarge": "course/en/assets/b7695e8db58855f0bc847cea83466179da94aebd.png",
+        "_large": "course/en/assets/b7695e8db58855f0bc847cea83466179da94aebd.png",
+        "_medium": "course/en/assets/b7695e8db58855f0bc847cea83466179da94aebd.png",
+        "_small": "course/en/assets/b7695e8db58855f0bc847cea83466179da94aebd.png"
+      },
+      "_backgroundStyles": {
+        "_backgroundRepeat": "repeat",
+        "_backgroundSize": "contain",
+        "_backgroundPosition": "center top"
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_pageHeader": {
+        "_textAlignment": {
+          "_title": "",
+          "_body": "",
+          "_instruction": ""
+        },
+        "_backgroundImage": {
+          "_xlarge": "",
+          "_large": "",
+          "_medium": "",
+          "_small": ""
+        },
+        "_backgroundStyles": {
+          "_backgroundRepeat": "no-repeat",
+          "_backgroundSize": "cover",
+          "_backgroundPosition": "center center"
+        },
+        "_minimumHeights": {
+          "_xlarge": null,
+          "_large": null,
+          "_medium": null,
+          "_small": null
+        }
+      }
+    }
+  },
+  {
+    "title": "Email Security",
+    "displayTitle": "Email Security",
+    "body": "",
+    "_classes": "",
+    "subtitle": "",
+    "pageBody": "<p>In 2024 41% of incidents reported to IS&amp;DP were the result of either a misaddressed email or/and sending personal/sensitive information unprotected to the wrong address. That is a 1% increase from 2023!</p>",
+    "instruction": "Scroll down to get started. ",
+    "_htmlClasses": "",
+    "linkText": "View",
+    "duration": "3 mins",
+    "_lockedBy": [],
+    "_lockType": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_requireCompletionOf": -1,
+    "_isA11yCompletionDescriptionEnabled": true,
+    "_id": "68e2c7fb432fa70c5d3c32e4",
+    "_type": "page",
+    "_parentId": "course",
+    "_graphic": {
+      "alt": "",
+      "src": "course/en/assets/0db97d381e3eafc67ea3c788653f6bc105b3ea03.png"
+    },
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_keepScrollPosition": {
+      "_isEnabled": true
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_showPageCompletion": true,
+      "_isCompletionIndicatorEnabled": false,
+      "_excludeAssessments": false
+    },
+    "_bookmarking": {
+      "_isEnabled": true,
+      "_level": "inherit"
+    },
+    "_homeButton": {
+      "_isEnabled": true,
+      "_hideHomeButton": false,
+      "_hideBackButton": true,
+      "_redirectToId": "",
+      "alt": "Menu",
+      "navLabel": "Menu",
+      "_navTooltip": {
+        "_isEnabled": true,
+        "text": "Menu"
+      }
+    },
+    "_pageIncompletePrompt": {
+      "_isEnabled": true
+    },
+    "_boxMenu": {
+      "_renderAsGroup": false
+    },
+    "_vanilla": {
+      "_backgroundImage": {
+        "_xlarge": "course/en/assets/92a10cc0e641a763d5cb582a5189985212ab26c8.png",
+        "_large": "course/en/assets/92a10cc0e641a763d5cb582a5189985212ab26c8.png",
+        "_medium": "course/en/assets/92a10cc0e641a763d5cb582a5189985212ab26c8.png",
+        "_small": "course/en/assets/92a10cc0e641a763d5cb582a5189985212ab26c8.png"
+      },
+      "_backgroundStyles": {
+        "_backgroundRepeat": "repeat-y",
+        "_backgroundSize": "contain",
+        "_backgroundPosition": "center center"
+      },
+      "_responsiveClasses": {
+        "_xlarge": "",
+        "_large": "",
+        "_medium": "",
+        "_small": ""
+      },
+      "_pageHeader": {
+        "_textAlignment": {
+          "_title": "",
+          "_body": "",
+          "_instruction": ""
+        },
+        "_backgroundImage": {
+          "_xlarge": "",
+          "_large": "",
+          "_medium": "",
+          "_small": ""
+        },
+        "_backgroundStyles": {
+          "_backgroundRepeat": "no-repeat",
+          "_backgroundSize": "cover",
+          "_backgroundPosition": "center center"
+        },
+        "_minimumHeights": {
+          "_xlarge": null,
+          "_large": null,
+          "_medium": null,
+          "_small": null
+        }
+      }
+    }
+  }
+]

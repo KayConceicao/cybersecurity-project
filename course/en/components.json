@@ -1,0 +1,2436 @@
+[
+  {
+    "_component": "pageNav",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "New Component Title",
+    "displayTitle": "",
+    "body": "",
+    "_id": "68e2c7fb432fa70c5d3c332a",
+    "_parentId": "68e2c7fb432fa70c5d3c32f1",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_loopStyle": "none",
+    "_shouldSkipOptionalPages": false,
+    "_buttons": {
+      "_returnToPreviousLocation": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Return",
+        "ariaLabel": "Return to previous location",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}"
+      },
+      "_previous": {
+        "_isEnabled": true,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Previous",
+        "ariaLabel": "Previous Page",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_root": {
+        "_isEnabled": true,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Menu",
+        "ariaLabel": "Go to main menu",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_up": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Back to menu",
+        "ariaLabel": "Back to menu",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_next": {
+        "_isEnabled": true,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": true,
+        "text": "Next",
+        "ariaLabel": "Next Page",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_sibling": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "{{inc index}}",
+        "ariaLabel": "Page {{inc index}}",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_close": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Close",
+        "ariaLabel": "Close window",
+        "_showTooltip": false,
+        "tooltip": "Close window"
+      }
+    }
+  },
+  {
+    "_component": "pageNav",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "New Component Title",
+    "displayTitle": "",
+    "body": "",
+    "_id": "68e2c7fb432fa70c5d3c332b",
+    "_parentId": "68e2c7fb432fa70c5d3c32f3",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_loopStyle": "none",
+    "_shouldSkipOptionalPages": false,
+    "_buttons": {
+      "_returnToPreviousLocation": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Return",
+        "ariaLabel": "Return to previous location",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}"
+      },
+      "_previous": {
+        "_isEnabled": true,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Previous",
+        "ariaLabel": "Previous Page",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_root": {
+        "_isEnabled": true,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Menu",
+        "ariaLabel": "Go to main menu",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_up": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Back to menu",
+        "ariaLabel": "Back to menu",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_next": {
+        "_isEnabled": true,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": true,
+        "text": "Next",
+        "ariaLabel": "Next Page",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_sibling": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "{{inc index}}",
+        "ariaLabel": "Page {{inc index}}",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_close": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Close",
+        "ariaLabel": "Close window",
+        "_showTooltip": false,
+        "tooltip": "Close window"
+      }
+    }
+  },
+  {
+    "_component": "pageNav",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "New Component Title",
+    "displayTitle": "",
+    "body": "",
+    "_id": "68e2c7fb432fa70c5d3c332c",
+    "_parentId": "68e2c7fb432fa70c5d3c32f5",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": true
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_loopStyle": "none",
+    "_shouldSkipOptionalPages": false,
+    "_buttons": {
+      "_returnToPreviousLocation": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Return",
+        "ariaLabel": "Return to previous location",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}"
+      },
+      "_previous": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Previous",
+        "ariaLabel": "Previous Page",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_root": {
+        "_isEnabled": true,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Let's get started!",
+        "ariaLabel": "Go to main menu",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_up": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Back to menu",
+        "ariaLabel": "Back to menu",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_next": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "icon icon-controls-small-right inline-icon",
+        "_alignIconRight": true,
+        "text": "Go to the next page",
+        "ariaLabel": "Next Page",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_sibling": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "{{inc index}}",
+        "ariaLabel": "Page {{inc index}}",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_close": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Close",
+        "ariaLabel": "Close window",
+        "_showTooltip": false,
+        "tooltip": "Close window"
+      }
+    }
+  },
+  {
+    "_component": "list",
+    "_classes": "list__small-images col-md-8",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Examples of bad passwords",
+    "displayTitle": "",
+    "body": "",
+    "_id": "68e2c7fb432fa70c5d3c3330",
+    "_parentId": "68e2c7fb432fa70c5d3c32f9",
+    "_type": "component",
+    "_layout": "right",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Don't use these passwords:",
+    "_columns": 4,
+    "_orderedList": false,
+    "_animateList": true,
+    "_percentInviewVertical": 70,
+    "_itemHorizontalAlignment": "start",
+    "_bulletAlignment": "start",
+    "_items": [
+      {
+        "title": "Password ",
+        "body": "",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "Winter123",
+        "body": "",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "Summer123",
+        "body": "",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "qwerty",
+        "body": "",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "password1234",
+        "body": "",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "iloveyou",
+        "body": "",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "qwerty123",
+        "body": "",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "letmein123",
+        "body": "",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "qwertyuiop",
+        "body": "",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "superman",
+        "body": "",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "123qweasdzxc",
+        "body": "",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "123123123",
+        "body": "",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "q1w2e3r4t5",
+        "body": "",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      }
+    ],
+    "bodyAfter": ""
+  },
+  {
+    "_component": "hotgrid",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "What types of phishing ",
+    "displayTitle": "What types of phishing ",
+    "body": "<p>Donec ultricies mi eros, sit amet ullamcorper dui consequat a. Duis accumsan turpis vel gravida tempus.</p>",
+    "_id": "68e2c7fb432fa70c5d3c3332",
+    "_parentId": "68e2c7fb432fa70c5d3c32f2",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_setCompletionOn": "allItems",
+    "_hidePagination": false,
+    "_canCycleThroughPagination": false,
+    "_columns": 4,
+    "_isRound": false,
+    "_showPlusIcon": true,
+    "_items": [
+      {
+        "title": "Quishing",
+        "body": "<p>Nam vel nibh vitae diam blandit consectetur at molestie justo. Phasellus finibus at tortor in sollicitudin. Sed ut pretium metus, vitae auctor ipsum. Cras rutrum metus nec consectetur condimentum. Nullam vitae lorem ante.<br>&nbsp;</p>",
+        "_imageAlignment": "right",
+        "_classes": "",
+        "_graphic": {
+          "src": "course/en/assets/f5d1a05fc44f4645cf0515e4def40c29fbbad6e2.png",
+          "srcHover": "",
+          "srcVisited": "",
+          "alt": "",
+          "title": "Quishing"
+        },
+        "_itemGraphic": {
+          "src": "course/en/assets/f5d1a05fc44f4645cf0515e4def40c29fbbad6e2.png",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "Spearing",
+        "body": "<p>Ut placerat mattis tempor. Ut a sapien eu neque porttitor imperdiet. Maecenas malesuada pharetra nisi pharetra tincidunt. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Phasellus viverra, arcu ut congue commodo, mi dolor placerat odio, nec dictum quam ex ac tellus.</p>",
+        "_imageAlignment": "right",
+        "_classes": "",
+        "_graphic": {
+          "src": "course/en/assets/3854c69522699ea781db5e297ded1b3193fc09d8.png",
+          "srcHover": "",
+          "srcVisited": "",
+          "alt": "",
+          "title": "Spearing"
+        },
+        "_itemGraphic": {
+          "src": "course/en/assets/3854c69522699ea781db5e297ded1b3193fc09d8.png",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "Whaling",
+        "body": "<p>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam quis ipsum at arcu aliquet dictum. Maecenas eros tellus, pellentesque sit amet lacinia posuere, ornare ut neque. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas quis dolor quis nulla pulvinar pretium. Nullam vel enim laoreet, egestas diam venenatis, sodales erat.&nbsp;</p>",
+        "_imageAlignment": "right",
+        "_classes": "",
+        "_graphic": {
+          "src": "course/en/assets/4d9d1287b2483780cf5ba943ad68a047dd231a60.png",
+          "srcHover": "",
+          "srcVisited": "",
+          "alt": "",
+          "title": "Whaling"
+        },
+        "_itemGraphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      }
+    ]
+  },
+  {
+    "_component": "accordion",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "What do they want?",
+    "displayTitle": "What do they want?",
+    "body": "<p>Aenean convallis interdum scelerisque. Maecenas ac neque accumsan, blandit mi id, facilisis nisi.&nbsp;</p>",
+    "_id": "68e2c7fb432fa70c5d3c3333",
+    "_parentId": "68e2c7fb432fa70c5d3c32fc",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Select each heading to find out more.",
+    "_setCompletionOn": "allItems",
+    "_items": [
+      {
+        "title": "Aliquam ",
+        "body": "<p>Aenean convallis interdum scelerisque. Maecenas ac neque accumsan, blandit mi id, facilisis nisi. Fusce mattis urna sit amet ipsum sagittis commodo.</p>",
+        "_titleIcon": "icon-link",
+        "_imageAlignment": "full",
+        "_graphic": {
+          "alt": "",
+          "src": "",
+          "attribution": ""
+        },
+        "_classes": ""
+      },
+      {
+        "title": "Nullam",
+        "body": "<p>ed luctus libero non eros sagittis imperdiet. Integer hendrerit justo ut est luctus, eu faucibus nulla sollicitudin. Cras nec augue fringilla, dapibus arcu eget, faucibus justo.</p>",
+        "_titleIcon": "icon-attachment",
+        "_imageAlignment": "full",
+        "_graphic": {
+          "alt": "",
+          "src": "",
+          "attribution": ""
+        },
+        "_classes": ""
+      },
+      {
+        "title": "Sed pretium sapien",
+        "body": "<p>Phasellus elit diam, pharetra non blandit vitae, luctus non nibh. Fusce non ipsum orci.</p>",
+        "_titleIcon": "icon-message",
+        "_imageAlignment": "full",
+        "_graphic": {
+          "alt": "",
+          "src": "",
+          "attribution": ""
+        },
+        "_classes": ""
+      }
+    ],
+    "_shouldCollapseItems": true,
+    "_shouldExpandFirstItem": false,
+    "_isCenterAligned": false
+  },
+  {
+    "_component": "text",
+    "_classes": "col-md-8",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Quote",
+    "displayTitle": "",
+    "body": "<blockquote><p>Duis efficitur consequat enim ut pretium.&nbsp;</p></blockquote>",
+    "_id": "68e2c7fb432fa70c5d3c3342",
+    "_parentId": "68e2c7fb432fa70c5d3c330a",
+    "_type": "component",
+    "_layout": "left",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": ""
+  },
+  {
+    "_component": "list",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Reusing passwords is dangerous",
+    "displayTitle": "Reusing passwords is dangerous",
+    "body": "<p>Sellus viverra, arcu ut congue commodo, mi dolor placerat odio, nec dictum quam ex ac tellus. Mauris convallis lacus nec eros venenatis maximus. Duis efficitur consequat enim ut pretium. Donec ultricies mi eros, sit amet ullamcorper dui consequat a. Duis accumsan turpis vel gravida tempus.</p>",
+    "_id": "68e2c7fb432fa70c5d3c3343",
+    "_parentId": "68e2c7fb432fa70c5d3c32ef",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_columns": 0,
+    "_orderedList": false,
+    "_animateList": false,
+    "_percentInviewVertical": 70,
+    "_itemHorizontalAlignment": "center",
+    "_bulletAlignment": "center",
+    "_items": [
+      {
+        "title": "",
+        "body": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "",
+        "body": "<p>Sed ac gravida erat. Nam tristique, velit sed pellentesque venenatis.</p>",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "",
+        "body": "<p>Cras nec elit non quam semper venenatis non et diam.</p>",
+        "_classes": "",
+        "_graphic": {
+          "src": "",
+          "alt": "",
+          "attribution": ""
+        }
+      }
+    ],
+    "bodyAfter": ""
+  },
+  {
+    "_component": "mcq",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Check your password knowledge",
+    "displayTitle": "Check your password knowledge",
+    "body": "<p>Maecenas malesuada pharetra nisi pharetra tincidunt?</p>",
+    "_id": "68e2c7fb432fa70c5d3c3345",
+    "_parentId": "68e2c7fb432fa70c5d3c330b",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Choose {{#if _isRadio}}one option{{else}}one or more options{{/if}} then select Submit.",
+    "ariaQuestion": "",
+    "_items": [
+      {
+        "text": "Correct option",
+        "altText": "",
+        "_shouldBeSelected": true,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Incorrect option",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Incorrect option",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Incorrect option",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      }
+    ],
+    "_attempts": 1,
+    "_canShowModelAnswer": true,
+    "_canShowCorrectness": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": true,
+    "_shouldDisplayAttempts": false,
+    "_isRandom": false,
+    "_recordInteraction": true,
+    "_hasItemScoring": false,
+    "_questionWeight": 1,
+    "_selectable": 1,
+    "_feedback": {
+      "title": "",
+      "correct": "<p>Correct! &nbsp;Duis efficitur consequat enim ut pretium. Donec ultricies mi eros, sit amet ullamcorper dui consequat a. Duis accumsan turpis vel gravida tempus.</p>",
+      "_incorrect": {
+        "final": "<p>Not quite, duis efficitur consequat enim ut pretium. Donec ultricies mi eros, sit amet ullamcorper dui consequat a. Duis accumsan turpis vel gravida tempus.</p>",
+        "notFinal": ""
+      },
+      "_partlyCorrect": {
+        "final": "",
+        "notFinal": ""
+      }
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_hideCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  },
+  {
+    "_component": "mcq",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Check your phishing knowledge",
+    "displayTitle": "Check your phishing knowledge",
+    "body": "<p>Sed ut pretium metus, vitae auctor ipsum?</p>",
+    "_id": "68e2c7fb432fa70c5d3c3346",
+    "_parentId": "68e2c7fb432fa70c5d3c330d",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Choose {{#if _isRadio}}one option{{else}}one or more options{{/if}} then select Submit.",
+    "ariaQuestion": "",
+    "_items": [
+      {
+        "text": "Incorrect option",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Correct option",
+        "altText": "",
+        "_shouldBeSelected": true,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Incorrect option",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Incorrect option",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      }
+    ],
+    "_attempts": 1,
+    "_canShowModelAnswer": true,
+    "_canShowCorrectness": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": true,
+    "_shouldDisplayAttempts": false,
+    "_isRandom": false,
+    "_recordInteraction": true,
+    "_hasItemScoring": false,
+    "_questionWeight": 1,
+    "_selectable": 1,
+    "_feedback": {
+      "title": "",
+      "correct": "<p>That's right. Phasellus viverra, arcu ut congue commodo, mi dolor placerat odio, nec dictum quam ex ac tellus.</p>",
+      "_incorrect": {
+        "final": "<p>That's not quite right. Phasellus viverra, arcu ut congue commodo, mi dolor placerat odio, nec dictum quam ex ac tellus.</p>",
+        "notFinal": ""
+      },
+      "_partlyCorrect": {
+        "final": "",
+        "notFinal": ""
+      }
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_hideCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  },
+  {
+    "_component": "graphic",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "New Component Title",
+    "displayTitle": "",
+    "body": "",
+    "_id": "68e2c7fb432fa70c5d3c334e",
+    "_parentId": "68e2c7fb432fa70c5d3c3313",
+    "_type": "component",
+    "_layout": "right",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_graphic": {
+      "alt": "",
+      "longdescription": "",
+      "large": "course/en/assets/5f14d62dc7e00a1fce6b8e5a3cb49a4233cae2d6.png",
+      "small": "course/en/assets/5f14d62dc7e00a1fce6b8e5a3cb49a4233cae2d6.png",
+      "attribution": "",
+      "_url": "",
+      "_target": null
+    },
+    "_isScrollable": false,
+    "_defaultScrollPercent": 0
+  },
+  {
+    "_component": "mcq",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Check your social engineering knowledge",
+    "displayTitle": "Check your social engineering knowledge",
+    "body": "<p>Maecenas eros tellus pellentesque sit amet lacinia posuere,?</p>",
+    "_id": "68e2c7fb432fa70c5d3c334f",
+    "_parentId": "68e2c7fb432fa70c5d3c3315",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Choose {{#if _isRadio}}one option{{else}}one or more options{{/if}} then select Submit.",
+    "ariaQuestion": "",
+    "_items": [
+      {
+        "text": "Correct option",
+        "altText": "",
+        "_shouldBeSelected": true,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Incorrect option",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Correct option",
+        "altText": "",
+        "_shouldBeSelected": true,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Incorrect option",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      }
+    ],
+    "_attempts": 1,
+    "_canShowModelAnswer": true,
+    "_canShowCorrectness": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": true,
+    "_shouldDisplayAttempts": false,
+    "_isRandom": false,
+    "_recordInteraction": true,
+    "_hasItemScoring": false,
+    "_questionWeight": 1,
+    "_selectable": 4,
+    "_feedback": {
+      "title": "",
+      "correct": "<p>That's right. Duis efficitur consequat enim ut pretium. Donec ultricies mi eros, sit amet ullamcorper dui consequat a. Duis accumsan turpis vel gravida tempus.</p>",
+      "_incorrect": {
+        "final": "<p>That's not quite right. Duis efficitur consequat enim ut pretium. Donec ultricies mi eros, sit amet ullamcorper dui consequat a. Duis accumsan turpis vel gravida tempus.</p>",
+        "notFinal": ""
+      },
+      "_partlyCorrect": {
+        "final": "",
+        "notFinal": ""
+      }
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_hideCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  },
+  {
+    "_component": "pageNav",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "New Component Title",
+    "displayTitle": "",
+    "body": "",
+    "_id": "68e2c7fb432fa70c5d3c3351",
+    "_parentId": "68e2c7fb432fa70c5d3c3318",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_loopStyle": "none",
+    "_shouldSkipOptionalPages": false,
+    "_buttons": {
+      "_returnToPreviousLocation": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Return",
+        "ariaLabel": "Return to previous location",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}"
+      },
+      "_previous": {
+        "_isEnabled": true,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Previous",
+        "ariaLabel": "Previous Page",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_root": {
+        "_isEnabled": true,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Menu",
+        "ariaLabel": "Go to main menu",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_up": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Back to menu",
+        "ariaLabel": "Back to menu",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_next": {
+        "_isEnabled": true,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": true,
+        "text": "Next",
+        "ariaLabel": "Next Page",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_sibling": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "{{inc index}}",
+        "ariaLabel": "Page {{inc index}}",
+        "_showTooltip": false,
+        "tooltip": "{{displayTitle}}",
+        "_customRouteId": ""
+      },
+      "_close": {
+        "_isEnabled": false,
+        "_lockUntilPageComplete": false,
+        "_order": 0,
+        "_classes": "",
+        "_iconClass": "",
+        "_alignIconRight": false,
+        "text": "Close",
+        "ariaLabel": "Close window",
+        "_showTooltip": false,
+        "tooltip": "Close window"
+      }
+    }
+  },
+  {
+    "_component": "mcq",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Check your email security knowledge",
+    "displayTitle": "Check your email security knowledge",
+    "body": "<p>You have an email to send to a customer and the attachment contains personal information. What should you do?</p>",
+    "_id": "68e2c7fb432fa70c5d3c3352",
+    "_parentId": "68e2c7fb432fa70c5d3c3319",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Choose {{#if _isRadio}}one option{{else}}one or more options{{/if}} then select Submit.",
+    "ariaQuestion": "",
+    "_items": [
+      {
+        "text": "Send the email and let the recipient know that the attachment contains personal information",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Password protect the attachment and send the email. Send the password using a separate form of communication.",
+        "altText": "",
+        "_shouldBeSelected": true,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Password protect the attachment and send the email and put the password in the email message",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      },
+      {
+        "text": "Don’t send the email at all",
+        "altText": "",
+        "_shouldBeSelected": false,
+        "_isPartlyCorrect": false,
+        "feedback": "",
+        "_score": 0
+      }
+    ],
+    "_attempts": 1,
+    "_canShowModelAnswer": true,
+    "_canShowCorrectness": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": true,
+    "_shouldDisplayAttempts": false,
+    "_isRandom": false,
+    "_recordInteraction": true,
+    "_hasItemScoring": false,
+    "_questionWeight": 1,
+    "_selectable": 1,
+    "_feedback": {
+      "title": "",
+      "correct": "<p>That's right.</p>",
+      "_incorrect": {
+        "final": "<p>That's not right, Password protect the attachment and send the email. Send the password using a separate form of communication.</p>",
+        "notFinal": ""
+      },
+      "_partlyCorrect": {
+        "final": "",
+        "notFinal": ""
+      }
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_hideCorrectAnswer": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  },
+  {
+    "_component": "text",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Encryption",
+    "displayTitle": "Encryption",
+    "body": "<p>If your email contains any personal/sensitive information that you want to protect it is recommended that you put the information into an attachment such as a password protected word document or Excel spreadsheet.</p><p><a href=\"https://theguild.unily.com/sites/coo/is-dp/SitePageModern/11126/email-encryption-guidance\" target=\"_blank\">Go to our email encryption page on the guild.</a></p><p>It is recommended that you set a password that is compliant with City &amp; Guilds password policy.</p><p><a href=\"https://theguild.unily.com/sites/coo/is-dp/SitePageModern/16400/password-guidance\" target=\"_blank\">More information on password creation can be found on our password Guild page</a>.</p>",
+    "_id": "68e2c7fb432fa70c5d3c3353",
+    "_parentId": "68e2c7fb432fa70c5d3c331a",
+    "_type": "component",
+    "_layout": "left",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": ""
+  },
+  {
+    "_component": "graphic",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "New Component Title",
+    "displayTitle": "",
+    "body": "",
+    "_id": "68e2c7fb432fa70c5d3c3354",
+    "_parentId": "68e2c7fb432fa70c5d3c331a",
+    "_type": "component",
+    "_layout": "right",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_graphic": {
+      "alt": "",
+      "longdescription": "",
+      "large": "course/en/assets/a9a2fdfd2f8f196774b168ba1004bfd42fe81727.png",
+      "small": "course/en/assets/a9a2fdfd2f8f196774b168ba1004bfd42fe81727.png",
+      "attribution": "",
+      "_url": "",
+      "_target": null
+    },
+    "_isScrollable": false,
+    "_defaultScrollPercent": 0
+  },
+  {
+    "_component": "list",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "New Component Title",
+    "displayTitle": "",
+    "body": "",
+    "_id": "68e2c7fb432fa70c5d3c335d",
+    "_parentId": "68e2c7fb432fa70c5d3c32f4",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "_columns": 0,
+    "_orderedList": false,
+    "_animateList": true,
+    "_percentInviewVertical": 5,
+    "_itemHorizontalAlignment": "start",
+    "_bulletAlignment": "start",
+    "_items": [
+      {
+        "title": "Visual accessibility settings",
+        "body": "<p>You can view the visual accessibility settings in the navigation bar to adjusting the display, the amount of potential distractions on the page, and the readability of the course.</p>",
+        "_classes": "",
+        "_graphic": {
+          "src": "course/en/assets/d94f04fee0fa6b77a2c72d072abf442b41faa61b.png",
+          "alt": "",
+          "attribution": ""
+        }
+      },
+      {
+        "title": "How this course works",
+        "body": "<p>To complete this course you will need to interact with all the activities, track your progress using the indicator in the navigation bar.</p>",
+        "_classes": "",
+        "_graphic": {
+          "src": "course/en/assets/6783ee24fabbb1756bab9f15fd0cb64191f0b1e8.png",
+          "alt": "",
+          "attribution": ""
+        }
+      }
+    ],
+    "bodyAfter": ""
+  },
+  {
+    "_component": "text",
+    "_classes": "col-md-4",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Bad passwords",
+    "displayTitle": "Bad passwords",
+    "body": "<p>Quisque quis sem lacus. Donec imperdiet est in purus tincidunt suscipit tristique vel nibh. Nam ligula augue, accumsan et augue non, volutpat molestie ligula. Cras scelerisque accumsan augue et tempor. Sed consequat vulputate arcu, eu dignissim arcu ornare a. In id vestibulum libero, vitae scelerisque dolor. Duis at auctor justo. Vivamus eu bibendum mauris, vel bibendum dui.</p>",
+    "_id": "68e2c7fb432fa70c5d3c335e",
+    "_parentId": "68e2c7fb432fa70c5d3c32f9",
+    "_type": "component",
+    "_layout": "left",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": ""
+  },
+  {
+    "_component": "accordion",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "What is Single Sign On (SSO)",
+    "displayTitle": "What is Single Sign On (SSO)",
+    "body": "",
+    "_id": "68e2c7fb432fa70c5d3c335f",
+    "_parentId": "68e2c7fb432fa70c5d3c3325",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Select the headings to find out more.",
+    "_setCompletionOn": "allItems",
+    "_items": [
+      {
+        "title": "Donec in molestie sapien",
+        "body": "<p>Ionec in molestie sapien. Aliquam erat volutpat. Aenean convallis interdum scelerisque. Maecenas ac neque accumsan, blandit mi id, facilisis nisi</p>",
+        "_titleIcon": "",
+        "_imageAlignment": "full",
+        "_graphic": {
+          "alt": "",
+          "src": "",
+          "attribution": ""
+        },
+        "_classes": ""
+      },
+      {
+        "title": "Fusce mattis urna sit amet",
+        "body": "<p>Aliquam erat volutpat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Nam vel nibh vitae diam blandit consectetur at molestie justo.</p>",
+        "_titleIcon": "",
+        "_imageAlignment": "full",
+        "_graphic": {
+          "alt": "",
+          "src": "",
+          "attribution": ""
+        },
+        "_classes": ""
+      },
+      {
+        "title": "Cras rutrum metus nec consectetur condimentum",
+        "body": "<p>Nam fringilla justo vitae est vulputate, at tempor erat lobortis. In ut aliquam sem. Ut placerat mattis tempor. Ut a sapien eu neque porttitor imperdiet.</p>",
+        "_titleIcon": "",
+        "_imageAlignment": "full",
+        "_graphic": {
+          "alt": "",
+          "src": "",
+          "attribution": ""
+        },
+        "_classes": ""
+      }
+    ],
+    "_shouldCollapseItems": true,
+    "_shouldExpandFirstItem": false,
+    "_isCenterAligned": false
+  },
+  {
+    "_component": "narrative",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "What is Ransomware?",
+    "displayTitle": "What is Ransomware?",
+    "body": "<p>Duis efficitur consequat enim ut pretium. Donec ultricies mi eros, sit amet ullamcorper dui consequat a. Duis accumsan turpis vel gravida tempus.</p>",
+    "_id": "68e2c7fb432fa70c5d3c3362",
+    "_parentId": "68e2c7fb432fa70c5d3c330e",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Select the next and back arrows to find out more.",
+    "mobileInstruction": "Select the plus icon followed by the next arrow to find out more.",
+    "_isTextBelowImage": false,
+    "_isMobileTextBelowImage": true,
+    "_isStackedOnMobile": false,
+    "_hasNavigationInTextArea": true,
+    "_setCompletionOn": "allItems",
+    "_items": [
+      {
+        "title": "Maecenas ",
+        "body": "<p>&nbsp;Curabitur non nulla non libero pretium mollis commodo in nulla. Nunc posuere fringilla suscipit. Fusce purus ex, ultricies eu ligula quis, elementum bibendum orci. Ut vestibulum nibh diam, eget feugiat leo sollicitudin ut.</p>",
+        "_graphic": {
+          "src": "course/en/assets/887b8af16ae896701ba8e70c3257e4fad3a9ffd1.png",
+          "alt": "",
+          "attribution": ""
+        },
+        "strapline": "Maecenas "
+      },
+      {
+        "title": "Fermentum ",
+        "body": "<p>Nullam quis mi commodo, fermentum erat vel, blandit diam. Sed vehicula vulputate ultricies. Sed luctus libero non eros sagittis imperdiet.</p>",
+        "_graphic": {
+          "src": "course/en/assets/7736e165045e613237f21951c98ffce51d94aed7.png",
+          "alt": "",
+          "attribution": ""
+        },
+        "strapline": "Fermentum "
+      },
+      {
+        "title": "Mauris convallis lacus",
+        "body": "<p>Phasellus viverra, arcu ut congue commodo, mi dolor placerat odio, nec dictum quam ex ac tellus. Mauris convallis lacus nec eros venenatis maximus. Duis efficitur consequat enim ut pretium. Donec ultricies mi eros, sit amet ullamcorper dui consequat a. Duis accumsan turpis vel gravida tempus.</p>",
+        "_graphic": {
+          "src": "course/en/assets/35c7e8cfcbcff801682443fc026fb0b6c24be080.png",
+          "alt": "",
+          "attribution": ""
+        },
+        "strapline": "Mauris convallis lacus"
+      }
+    ]
+  },
+  {
+    "_component": "accordion",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Social Engineering",
+    "displayTitle": "Social Engineering",
+    "body": "<p>Cras scelerisque accumsan augue et tempor. Sed consequat vulputate arcu, eu dignissim arcu ornare a. In id vestibulum libero, vitae scelerisque dolor.</p>",
+    "_id": "68e2c7fb432fa70c5d3c3363",
+    "_parentId": "68e2c7fb432fa70c5d3c3313",
+    "_type": "component",
+    "_layout": "left",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Select the headings to find out more.",
+    "_setCompletionOn": "allItems",
+    "_items": [
+      {
+        "title": "Aliquam erat volutpat",
+        "body": "<p>Aenean convallis interdum scelerisque. Maecenas ac neque accumsan, blandit mi id, facilisis nisi. Fusce mattis urna sit amet ipsum sagittis commodo. In euismod eu purus et interdum. Aliquam erat volutpat.&nbsp;</p>",
+        "_titleIcon": "icon-question",
+        "_imageAlignment": "full",
+        "_graphic": {
+          "alt": "",
+          "src": "",
+          "attribution": ""
+        },
+        "_classes": ""
+      },
+      {
+        "title": "Vestibulum ante ipsum primis",
+        "body": "<p>&nbsp;Sed ut pretium metus, vitae auctor ipsum. Cras rutrum metus nec consectetur condimentum. Nullam vitae lorem ante.</p>",
+        "_titleIcon": "icon-persons",
+        "_imageAlignment": "full",
+        "_graphic": {
+          "alt": "",
+          "src": "",
+          "attribution": ""
+        },
+        "_classes": ""
+      },
+      {
+        "title": "Class aptent taciti sociosqu",
+        "body": "<p>&nbsp;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas quis dolor quis nulla pulvinar pretium. Nullam vel enim laoreet, egestas diam venenatis, sodales erat. Integer cursus ante in blandit tempus. Curabitur non nulla non libero pretium mollis commodo in nulla.&nbsp;</p>",
+        "_titleIcon": "icon-block",
+        "_imageAlignment": "full",
+        "_graphic": {
+          "alt": "",
+          "src": "",
+          "attribution": ""
+        },
+        "_classes": ""
+      }
+    ],
+    "_shouldCollapseItems": true,
+    "_shouldExpandFirstItem": false,
+    "_isCenterAligned": false
+  },
+  {
+    "_component": "narrative",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Types of Social Engineering",
+    "displayTitle": "Types of Social Engineering",
+    "body": "",
+    "_id": "68e2c7fb432fa70c5d3c3364",
+    "_parentId": "68e2c7fb432fa70c5d3c3314",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "Select the next and back arrows to find out more.",
+    "mobileInstruction": "Select the plus icon followed by the next arrow to find out more.",
+    "_isTextBelowImage": false,
+    "_isMobileTextBelowImage": true,
+    "_isStackedOnMobile": false,
+    "_hasNavigationInTextArea": true,
+    "_setCompletionOn": "allItems",
+    "_items": [
+      {
+        "title": "Pellentesque ",
+        "body": "<p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Phasellus viverra, arcu ut congue commodo, mi dolor placerat odio, nec dictum quam ex ac tellus.</p>",
+        "_graphic": {
+          "src": "course/en/assets/a1b829b2b9cad601df36b449fc5396011d9a523e.png",
+          "alt": "",
+          "attribution": ""
+        },
+        "strapline": "Pellentesque "
+      },
+      {
+        "title": "Mauris convallis",
+        "body": "<p>Mauris convallis lacus nec eros venenatis maximus. Duis efficitur consequat enim ut pretium. Donec ultricies mi eros, sit amet ullamcorper dui consequat a. Duis accumsan turpis vel gravida tempus.</p>",
+        "_graphic": {
+          "src": "course/en/assets/054a0d7fc06d3d7d40be95deac7e89f5f3236412.png",
+          "alt": "",
+          "attribution": ""
+        },
+        "strapline": "Mauris convallis"
+      },
+      {
+        "title": " Lorem ipsum dolor",
+        "body": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas quis dolor quis nulla pulvinar pretium. Nullam vel enim laoreet, egestas diam venenatis, sodales erat. Integer cursus ante in blandit tempus. Curabitur non nulla non libero pretium mollis commodo in nulla. Nunc posuere fringilla suscipit.</p>",
+        "_graphic": {
+          "src": "course/en/assets/b8253977dd207adad48377cf9f97779e75aed6d7.png",
+          "alt": "",
+          "attribution": ""
+        },
+        "strapline": " Lorem ipsum dolor"
+      }
+    ]
+  },
+  {
+    "_component": "hero",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "What makes a strong password",
+    "displayTitle": "What makes a strong password",
+    "body": "<p>In viverra nec nisi et laoreet. Ut non mollis nunc, non lobortis dui. Nulla eget felis sit amet libero pellentesque efficitur quis at neque. Donec faucibus nisl lorem, quis ullamcorper nibh congue at.</p><p>&nbsp;Aliquam erat volutpat. Aenean convallis interdum scelerisque. Maecenas ac neque accumsan, blandit mi id, facilisis nisi. Fusce mattis urna sit amet ipsum sagittis commodo.&nbsp;</p>",
+    "_id": "68e2c7fb432fa70c5d3c3365",
+    "_parentId": "68e2c7fb432fa70c5d3c3327",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "mobileInstruction": "",
+    "_templateName": "heroD",
+    "_templateNameCustom": "",
+    "_textRenderOrder": "first",
+    "_fillScreenHeight": false,
+    "_button": {
+      "_isEnabled": false,
+      "label": "Continue",
+      "_iconClass": ""
+    },
+    "_graphic": {
+      "_xlarge": "course/en/assets/7190ec9015067d688f4625966fba7c767c42c62e.png",
+      "_large": "course/en/assets/7190ec9015067d688f4625966fba7c767c42c62e.png",
+      "_medium": "course/en/assets/7190ec9015067d688f4625966fba7c767c42c62e.png",
+      "_small": "course/en/assets/7190ec9015067d688f4625966fba7c767c42c62e.png",
+      "alt": "",
+      "attribution": "",
+      "_srcFocalPoint": "center"
+    },
+    "_textAlignment": {
+      "_title": "",
+      "_body": "",
+      "_instruction": ""
+    },
+    "_backgroundImage": {
+      "_xlarge": "",
+      "_large": "",
+      "_medium": "",
+      "_small": ""
+    },
+    "_backgroundStyles": {
+      "_backgroundRepeat": "no-repeat",
+      "_backgroundSize": "cover",
+      "_backgroundPosition": "center top"
+    },
+    "_minimumHeights": {
+      "_xlarge": null,
+      "_large": null,
+      "_medium": null,
+      "_small": null
+    },
+    "_responsiveClasses": {
+      "_xlarge": "",
+      "_large": "",
+      "_medium": "",
+      "_small": ""
+    }
+  },
+  {
+    "_component": "hero",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Phishing",
+    "displayTitle": "Phishing",
+    "body": "<p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Phasellus viverra, arcu ut congue commodo, mi dolor placerat odio, nec dictum quam ex ac tellus.&nbsp;</p><p>Mauris convallis lacus nec eros venenatis maximus. Duis efficitur consequat enim ut pretium.&nbsp;</p>",
+    "_id": "68e2c7fb432fa70c5d3c3366",
+    "_parentId": "68e2c7fb432fa70c5d3c330c",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "mobileInstruction": "",
+    "_templateName": "heroD",
+    "_templateNameCustom": "",
+    "_textRenderOrder": "first",
+    "_fillScreenHeight": false,
+    "_button": {
+      "_isEnabled": false,
+      "label": "Continue",
+      "_iconClass": ""
+    },
+    "_graphic": {
+      "_xlarge": "course/en/assets/ca5ee81073b73731f439951f6dae8668dc287dad.png",
+      "_large": "course/en/assets/ca5ee81073b73731f439951f6dae8668dc287dad.png",
+      "_medium": "course/en/assets/ca5ee81073b73731f439951f6dae8668dc287dad.png",
+      "_small": "course/en/assets/ca5ee81073b73731f439951f6dae8668dc287dad.png",
+      "alt": "",
+      "attribution": "",
+      "_srcFocalPoint": "center"
+    },
+    "_textAlignment": {
+      "_title": "",
+      "_body": "",
+      "_instruction": ""
+    },
+    "_backgroundImage": {
+      "_xlarge": "",
+      "_large": "",
+      "_medium": "",
+      "_small": ""
+    },
+    "_backgroundStyles": {
+      "_backgroundRepeat": "no-repeat",
+      "_backgroundSize": "cover",
+      "_backgroundPosition": "center top"
+    },
+    "_minimumHeights": {
+      "_xlarge": null,
+      "_large": null,
+      "_medium": null,
+      "_small": null
+    },
+    "_responsiveClasses": {
+      "_xlarge": "",
+      "_large": "",
+      "_medium": "",
+      "_small": ""
+    }
+  },
+  {
+    "_component": "hero",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_isA11yCompletionDescriptionEnabled": true,
+    "title": "Is email security important?",
+    "displayTitle": "Is email security important?",
+    "body": "<p>Email security is paramount for organisations as it directly impacts their business operations, financial stability, and customer trust. With the increasing sophistication of cyber threats, ensuring robust email security becomes more vital than ever. Effective email security measures can prevent data breaches, financial losses, and legal complications, making them a crucial aspect of overall business health.</p><p>To help reduce potential incidents from happening, follow these tips when sending email;</p><ul><li>Double check the email addresses(s) before sending.</li><li>Add delayed send to your email account.</li></ul>",
+    "_id": "68e2c7fb432fa70c5d3c3367",
+    "_parentId": "68e2c7fb432fa70c5d3c3317",
+    "_type": "component",
+    "_layout": "full",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_vanilla": {
+      "_textAlignment": {
+        "_title": "",
+        "_body": "",
+        "_instruction": ""
+      }
+    },
+    "instruction": "",
+    "mobileInstruction": "",
+    "_templateName": "heroD",
+    "_templateNameCustom": "",
+    "_textRenderOrder": "first",
+    "_fillScreenHeight": false,
+    "_button": {
+      "_isEnabled": false,
+      "label": "Continue",
+      "_iconClass": ""
+    },
+    "_graphic": {
+      "_xlarge": "course/en/assets/8a518b187485c520e65609cad42931dcb3789a91.jpg",
+      "_large": "course/en/assets/8a518b187485c520e65609cad42931dcb3789a91.jpg",
+      "_medium": "course/en/assets/8a518b187485c520e65609cad42931dcb3789a91.jpg",
+      "_small": "course/en/assets/8a518b187485c520e65609cad42931dcb3789a91.jpg",
+      "alt": "",
+      "attribution": "",
+      "_srcFocalPoint": "left"
+    },
+    "_textAlignment": {
+      "_title": "",
+      "_body": "",
+      "_instruction": ""
+    },
+    "_backgroundImage": {
+      "_xlarge": "",
+      "_large": "",
+      "_medium": "",
+      "_small": ""
+    },
+    "_backgroundStyles": {
+      "_backgroundRepeat": "no-repeat",
+      "_backgroundSize": "cover",
+      "_backgroundPosition": "center top"
+    },
+    "_minimumHeights": {
+      "_xlarge": null,
+      "_large": null,
+      "_medium": null,
+      "_small": null
+    },
+    "_responsiveClasses": {
+      "_xlarge": "",
+      "_large": "",
+      "_medium": "",
+      "_small": ""
+    }
+  }
+]
